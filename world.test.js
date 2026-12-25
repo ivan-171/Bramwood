@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {GRID,TILE_H,TILE_W,point,weatherForDay,installations,villageDescriptors,BUILDING_SLOTS,SEASON_COLORS} from '../world.js';
-import {newGame,decide,construct,advance,seasonOf} from '../engine.js';
+import {GRID,TILE_H,TILE_W,point,weatherForDay,installations,villageDescriptors,BUILDING_SLOTS,SEASON_COLORS} from './world.js';
+import {newGame,decide,construct,advance,seasonOf} from './engine.js';
 
 test('El mundo isométrico tiene 14x14 casillas y proyección regular',()=>{
   assert.equal(GRID,14);assert.deepEqual(point(0,0),{x:0,y:0});

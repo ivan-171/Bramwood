@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#11251d" />
+  <meta name="theme-color" content="#ede6d7" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="description" content="Bramwood v0.5 The Living World, juego de aldea medieval en un único HTML." />
   
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2236%22%20fill%3D%22%2311251d%22/%3E%3Cpath%20d%3D%22M96%2021L169%2096%2096%20171%2023%2096Z%22%20fill%3D%22none%22%20stroke%3D%22%23d8ba7c%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M95%2038l-27%2067h20l-14%2036h45l-16-36h23z%22%20fill%3D%22%238bb090%22/%3E%3Crect%20x%3D%2290%22%20y%3D%22100%22%20width%3D%2211%22%20height%3D%2240%22%20fill%3D%22%23d6b887%22/%3E%3Cpath%20d%3D%22M43%20143h105%22%20stroke%3D%22%23d8ba7c%22%20stroke-width%3D%224%22/%3E%3C/svg%3E%0A" type="image/svg+xml" />
-  <title>Bramwood — The Living World · v0.5.1</title>
+  <title>Bramwood — The Living World · v0.5.2</title>
   <style>:root{--bg:#102019;--bg2:#172a20;--panel:#1a2e24;--panel2:#20362a;--border:#425343;--muted:#a5b5a6;--soft:#bac7b4;--text:#eee9d7;--gold:#e5c482;--gold2:#b89458;--green:#a7c39b;--red:#ecae91;--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% -12%,#375345 0%,transparent 38%),linear-gradient(140deg,#102219 0%,#101d18 80%);color:var(--text);font:14px/1.55 var(--sans);min-height:100vh}button{font:inherit;cursor:pointer}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}em{font-weight:400;color:var(--gold)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:600}h1{font-size:clamp(39px,5vw,65px);line-height:1.07;margin:8px 0 12px}h2{font-size:38px;line-height:1.15;margin:8px 0}h3{font-size:27px;line-height:1.15;margin:9px 0 11px}p{color:var(--soft)}.app-shell{max-width:1320px;margin:0 auto;padding:0 25px}.topbar{display:flex;align-items:center;justify-content:space-between;height:82px;border-bottom:1px solid #3f5443}.brand{display:flex;gap:13px;align-items:center}.brand-mark{width:46px;height:46px;border:1px solid #b99a61;display:grid;place-items:center;transform:rotate(45deg);color:#e6cc93;font-size:33px}.brand-mark::first-letter{display:inline-block}.brand-name{letter-spacing:.22em;font:600 24px var(--serif);line-height:1.15}.brand-caption{font-size:9px;letter-spacing:.27em;color:var(--gold);font-weight:700}.top-controls{display:flex;gap:18px;align-items:center}.save-status{color:#a3bba8;font-size:11px}.icon-button{background:#1e3428;border:1px solid #465844;border-radius:8px;color:#e5d7bc;min-height:40px;min-width:40px;font-size:20px}.masthead{padding:38px 1px 25px}.masthead-top,.time-bar{display:flex;align-items:center;justify-content:space-between;gap:15px}.eyebrow,.section-label{font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:700}.season-badge{font-size:11px;border:1px solid #738573;border-radius:30px;padding:6px 13px;color:#d3dfc8}.masthead p{max-width:570px;font-size:14px;margin-bottom:22px}.time-bar{border-top:1px solid #3a4e3d;padding-top:15px;color:#abbbaa;font-size:12px}.time-bar span:first-child{color:#e0c996}.resource-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin:6px 0 19px}.resource{background:#1b3025;border:1px solid #35483c;border-radius:8px;padding:13px 13px 11px;min-height:87px}.resource-top{display:flex;align-items:center;justify-content:space-between;gap:5px;color:#acbcae;font-size:10px;letter-spacing:.04em}.resource-symbol{color:#d8c28b;font-size:17px}.resource-value{font-size:26px;font-weight:600;line-height:1.3;color:#f2ebd9;letter-spacing:-.04em}.resource-rate{font-size:10px;color:#9ec49e}.resource-rate.negative{color:#e1a38a}.tabs{display:flex;gap:9px;border-bottom:1px solid #405342;margin-bottom:22px;overflow-x:auto}.tab{border:0;border-bottom:2px solid transparent;padding:13px 22px 14px;color:#aebbad;background:transparent;white-space:nowrap;font-weight:600;font-size:12px;min-height:45px}.tab.active{color:#efd49d;border-color:var(--gold);background:#27372a}.tab-content{display:none;animation:show .2s ease-in}.tab-content.active{display:block}@keyframes show{from{opacity:.65;transform:translateY(4px)}to{opacity:1;transform:none}}.two-column{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(290px,.85fr);gap:20px}.primary-column,.side-column{display:flex;flex-direction:column;gap:17px;min-width:0}.panel{background:linear-gradient(145deg,#1b3025,#182a21);border:1px solid #3e5240;border-radius:10px;padding:21px;min-width:0}.village-view{height:320px;position:relative;overflow:hidden;border-radius:10px;border:1px solid #67765d;background:#4a6f62}.village-art{width:100%;height:100%;display:block}.village-view.winter .village-art{filter:grayscale(.43) brightness(.93) hue-rotate(15deg)}.village-view.autumn .village-art{filter:sepia(.23) saturate(.85)}.village-overlay{position:absolute;top:0;left:0;right:0;padding:18px 20px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.18em;color:#fff1d1;background:linear-gradient(#18352bba,transparent);z-index:1;font-weight:700}.village-tag{color:#f0dcaf}.village-legend{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;background:linear-gradient(transparent,#10251dda);padding:35px 19px 15px;color:#f5e5bd;font-size:12px}.unlock-art{display:none}.village-view.has-tower #artTower,.village-view.has-wall #artPalisade{display:block}.event-area{display:flex;flex-direction:column;gap:15px}.event-card{background:linear-gradient(145deg,#2b382b,#202d22);border:1px solid #90764e;border-radius:10px;padding:25px 25px 21px;position:relative;overflow:hidden;box-shadow:0 7px 30px #00000022}.event-card::before{content:'✧';position:absolute;right:18px;top:-30px;font:130px var(--serif);color:#cfb2780b}.event-header{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative}.event-pill{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#dbb981;background:#5e4b2e73;border:1px solid #9e7d49;border-radius:20px;padding:4px 11px}.event-card h2{font-size:37px;margin:10px 0 10px}.event-card p{line-height:1.8;color:#d2d4c4;max-width:650px;font-size:13px}.speaker{font-size:11px;color:#d2b987;margin-bottom:16px}.choices{display:flex;flex-direction:column;gap:9px}.choice{width:100%;border:1px solid #576b55;background:#263b2e;border-radius:7px;display:flex;text-align:left;gap:13px;align-items:center;padding:11px 14px;color:#f3ebd9;transition:background .2s,border-color .2s}.choice:not(:disabled):hover{background:#364e39;border-color:#c8aa6d}.choice-index{width:27px;height:27px;border:1px solid #aa9161;color:#e3c991;font-family:var(--serif);font-size:18px;display:grid;place-items:center;border-radius:4px;flex:0 0 auto}.choice-body{display:block;min-width:0;flex:1}.choice-body strong{display:block;font-size:12px}.choice-body small{display:block;color:#adbba9;font-size:10px;line-height:1.6;margin-top:2px}.choice-arrow{color:#dbc58c}.event-message{padding:20px;border:1px solid #4c6650;background:#223b2d;border-radius:8px}.event-message h3{font-size:30px}.event-message p{margin-bottom:0}.outcome{border-left:3px solid #cbb07b;padding:15px 19px;background:#2c3c2d;margin:0 0 14px;border-radius:0 7px 7px 0}.outcome strong{display:block;color:#e8d092;font-size:11px;letter-spacing:.1em}.outcome p{margin:6px 0 0;color:#dcdac8}.day-controls{display:flex;align-items:center;justify-content:space-between;gap:18px}.day-controls strong{display:block;font-size:12px;margin:8px 0;color:#ede4d1}.day-controls small{font-size:10px;color:#9aaa9b}.turn-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.action-button,.secondary-button,.danger-button{padding:11px 15px;border-radius:6px;min-height:42px;border:1px solid #b99b64;background:#c6a76b;color:#18241e;font-weight:700;font-size:12px;white-space:nowrap}.action-button:hover:not(:disabled){background:#e2c588}.action-button span{margin-left:9px}.secondary-button{background:#263a2e;border-color:#66785e;color:#e2d6bb}.secondary-button:hover:not(:disabled){background:#364e3d}.danger-button{background:#4e2928;border-color:#9f5954;color:#ffded2}.mood-bar{margin-top:19px}.mood-head{display:flex;justify-content:space-between;font-size:11px;margin-bottom:8px}.mood-head b{color:#e9dec4}.bar-track,.progress-track{height:7px;border-radius:7px;background:#37493b;overflow:hidden}.bar-fill,.progress-fill{height:100%;border-radius:7px;background:linear-gradient(90deg,#9bb990,#e3c37c);transition:width .3s}.mood-bar.low .bar-fill{background:linear-gradient(90deg,#9d614b,#e6a083)}.objective-panel p{font-size:12px;line-height:1.7}.progress-fill{width:0}.right-caption{text-align:right;font-size:10px;color:#c8b585;margin-top:7px}.whisper{padding:11px 0;border-bottom:1px solid #35483b;display:flex;gap:11px;color:#c0cbba;font-size:12px;line-height:1.55}.whisper:last-child{border:0;padding-bottom:0}.whisper-mark{font-size:19px;color:#dec284}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:8px 0 24px}.page-heading p{max-width:620px;font-size:12px;margin:0}.orders{border:1px solid #88734d;background:#51462e;padding:8px 12px;color:#f4d69a;border-radius:7px;font-size:12px;white-space:nowrap}.council-columns{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.3fr);gap:19px}.spaced{margin-top:34px}.option-list{display:grid;gap:8px}.option-row{padding:12px;border:1px solid #4a5c49;border-radius:7px;background:#20372a;color:#ece7d4;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:9px;width:100%}.option-row.selected{border-color:#c6aa70;background:#39432e}.option-row strong,.build-card strong{font-size:12px;display:block}.option-row small,.build-card small{font-size:10px;color:#aebba9;display:block;margin-top:3px}.option-row .tick{font-size:18px;color:#e1c383}.build-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.build-card{padding:14px;border:1px solid #4b5d4a;background:#22382b;border-radius:7px;display:flex;flex-direction:column;gap:8px;min-width:0}.build-card .build-head{display:flex;align-items:center;justify-content:space-between;gap:7px}.build-card .count{font-size:10px;border:1px solid #71836b;border-radius:20px;padding:3px 7px;color:#e7d59d}.build-cost{font-size:10px;color:#e3c588;line-height:1.6}.build-card button{width:100%;margin-top:auto;border:1px solid #8d835f;border-radius:5px;background:#344633;color:#e9d49a;font-weight:700;font-size:11px;padding:8px}.build-card button:hover:not(:disabled){background:#4c5f42}.people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.person-card{background:linear-gradient(145deg,#21392b,#1c2e24);border:1px solid #465947;border-radius:9px;padding:18px}.person-head{display:flex;align-items:center;gap:12px}.person-avatar{width:49px;height:49px;border-radius:50%;border:1px solid #b39b70;display:grid;place-items:center;font:600 26px var(--serif);color:#e1c68d;background:#304a35;flex-shrink:0}.person-card h3{font-size:25px;margin:0}.person-card .role{font-size:10px;letter-spacing:.08em;color:#e1c68d}.person-card p{font-size:12px;margin:17px 0}.person-status{display:flex;justify-content:space-between;color:#aebfad;font-size:11px;margin-top:10px}.person-status b{color:#eddfc0}.people-summary{margin-top:18px}.journal{display:flex;flex-direction:column}.journal-entry{display:grid;grid-template-columns:74px minmax(0,1fr);border-bottom:1px solid #38493a;padding:16px 0;gap:14px}.journal-entry:last-child{border:0}.journal-time{color:#bca978;font-size:10px}.journal-entry h4{font-size:13px;margin:0 0 6px;color:#f0e3c6}.journal-entry p{font-size:11px;margin:0}.achievement{display:flex;align-items:center;gap:10px;border-bottom:1px solid #3c4f3e;padding:11px 0;font-size:12px;color:#acb6a5}.achievement.done{color:#e8ddb9}.achievement span:first-child{color:#e5c381;font-size:16px;width:20px}.chart-svg{width:100%;height:auto}.chart-note{font-size:10px;color:#9cab9d}footer{padding:30px 0;margin-top:45px;border-top:1px solid #354a39;display:flex;justify-content:space-between;gap:12px;color:#829687;font-size:9px;letter-spacing:.12em}.settings-dialog{width:min(450px,calc(100% - 24px));border:1px solid #867854;border-radius:12px;background:#203328;color:#f0e9d8;padding:24px;box-shadow:0 12px 80px #0009}.settings-dialog::backdrop{background:#07130dbb}.settings-dialog .dialog-header{display:flex;justify-content:space-between;align-items:center}.settings-dialog p,.settings-dialog small{font-size:12px;color:#bfcaba}.dialog-actions{display:grid;gap:9px;margin:20px 0}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);border:1px solid #b9a270;background:#25372a;color:#f3e2c0;padding:13px 20px;border-radius:8px;box-shadow:0 6px 25px #0008;font-size:12px;z-index:30;max-width:calc(100% - 30px);transition:transform .23s;pointer-events:none}.toast.visible{transform:translate(-50%,0)}.empty-list{color:#a9b9a8;font-size:12px;margin-top:12px}
 @media(max-width:950px){.app-shell{padding:0 17px}.two-column,.council-columns{grid-template-columns:1fr}.side-column{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.side-column .panel{padding:16px}.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.village-view{height:300px}.resource-strip{grid-template-columns:repeat(3,1fr)}.page-heading{align-items:flex-start}}
@@ -19,36 +19,180 @@
 .world-section{display:flex;flex-direction:column;gap:12px}.world-section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;padding:2px 0 0}.world-section-head h2{font-family:var(--serif);font-size:29px;margin:3px 0 0;color:#f2e6ca}.world-signal{color:#a9c7ad;font-size:9px;letter-spacing:.11em;white-space:nowrap}.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#86c298;margin-right:5px;box-shadow:0 0 9px #9cce94}.village-view{height:clamp(350px,45vw,535px);border:1px solid #b89b61;border-radius:14px;box-shadow:0 20px 55px #07171188,inset 0 0 0 2px #152a26;isolation:isolate;background:#3d6254;position:relative;overflow:hidden}.world-canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.world-canvas:active{cursor:grabbing}.village-view .village-overlay{pointer-events:none;z-index:3;left:0;right:0;padding:17px 19px;font-size:10px;background:linear-gradient(#132d25ce,transparent)}.village-view .village-legend{pointer-events:none;z-index:3;background:linear-gradient(transparent,#0d221bdf);padding:38px 18px 13px}.map-controls{position:absolute;right:12px;top:56px;display:flex;flex-direction:column;z-index:5;gap:5px}.map-controls button{font-size:22px;line-height:1;width:35px;height:35px;background:#152c27e8;color:#f3dfb5;border:1px solid #ab966980;border-radius:7px;box-shadow:0 2px 9px #08181099}.map-controls button:hover{background:#3d5744}.map-instruction{position:absolute;left:50%;transform:translateX(-50%);top:49px;white-space:nowrap;color:#f7e8c4ad;background:#152b26a8;border:1px solid #ffffff16;border-radius:30px;padding:4px 13px;font-size:9px;letter-spacing:.03em;pointer-events:none;z-index:3}.map-selection{min-height:69px;background:linear-gradient(120deg,#233d30,#1c322a);border:1px solid #607457;border-radius:10px;display:flex;align-items:center;gap:13px;padding:10px 14px;box-shadow:0 7px 20px #08180c48}.map-selection.selected{border-color:#bba268}.selection-symbol{width:37px;height:37px;border-radius:9px;background:#365342;border:1px solid #8a8863;color:#ead6a3;display:grid;place-items:center;font-size:21px;flex-shrink:0}.selection-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.selection-text strong{color:#f4e6c5;font-size:13px}.selection-text span{color:#afc5b0;font-size:11px;line-height:1.5}.selection-action{border:1px solid #a88e59;border-radius:7px;background:#3a4632;color:#f0d5a3;font-size:11px;padding:10px;white-space:nowrap}.selection-action[hidden],.day-recap[hidden]{display:none}.day-recap{background:linear-gradient(115deg,#263b2c,#1c352c);border:1px solid #75855a;border-left:3px solid #deb877;border-radius:9px;padding:16px;animation:appearRecap .28s}.recap-head{display:flex;justify-content:space-between;align-items:center;color:#f3deb7;font-size:15px}.recap-close{color:#dbcaa6;background:none;border:0;font-size:24px;line-height:1}.recap-stats{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}.recap-stat{font-size:10px;border:1px solid #779d7855;background:#234b373e;border-radius:4px;color:#afdda9;padding:3px 7px}.recap-stat.loss{color:#f6bc9f;border-color:#c980724d}.day-recap p{margin:5px 0 0;font-size:12px}.topbar{height:74px}.masthead{padding-top:27px;padding-bottom:21px}.masthead h1{font-size:clamp(38px,4.1vw,55px)}.world-section-head .section-label{color:#c5ac72}@keyframes appearRecap{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:950px){.village-view{height:470px}}
 @media(max-width:640px){.world-section-head h2{font-size:24px}.world-signal{font-size:0}.world-signal .live-dot{font-size:11px}.village-view{height:390px;border-radius:11px}.village-view .village-overlay{padding:12px;font-size:8px}.village-view .village-legend{padding:32px 12px 11px;font-size:10px}.map-controls{right:9px;top:46px}.map-controls button{width:33px;height:33px;font-size:20px}.map-instruction{top:auto;bottom:40px;font-size:8px;width:max-content;max-width:94%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:4px 10px}.map-selection{padding:10px;gap:9px}.selection-text strong{font-size:12px}.selection-text span{font-size:10px}.selection-action{font-size:9px;padding:8px;max-width:85px;white-space:normal}.masthead{padding-top:20px}.masthead h1{font-size:40px}}
+
+/* v0.5.2 — Almanaque de Bramwood.
+   A woodcut village almanac: flax paper, charcoal ink, walnut wood, and natural scene colors.
+   The isometric canvas remains unchanged; the interface reads like a ledger, not a dashboard. */
+:root{--bg:#ede6d7;--bg2:#f7f1e5;--panel:#f7f1e5;--panel2:#e5dcc8;--border:#c8bda6;--muted:#665d50;--soft:#534a3d;--text:#342d25;--gold:#76532f;--gold2:#76532f;--green:#3f694e;--red:#9c432e;--serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;--sans:"Trebuchet MS",Arial,sans-serif;color-scheme:light}
+html{scroll-behavior:auto}body{background:#ede6d7;color:var(--text);font:14px/1.5 var(--sans)}
+.app-shell{max-width:1240px;padding:0 25px}
+.topbar{height:61px;border-bottom:2px solid #554333;gap:8px}
+.brand{gap:9px}.brand-mark{width:40px;height:40px;border:0;border-radius:0;transform:none;background:transparent;color:#554333}
+.brand-mark svg{width:39px;height:39px;display:block}
+.brand-name{font:700 24px/1 var(--serif);letter-spacing:-.025em;color:#342d25}
+.brand-caption{font:600 11px/1.3 var(--sans);letter-spacing:0;color:#665d50}
+.save-status{font:600 11px/1 var(--sans);color:#3f694e}
+.icon-button{background:none;border:0;border-radius:0;color:#554333;min-width:44px;min-height:44px}
+.top-controls{gap:7px}
+.masthead{padding:15px 0 9px}
+.masthead h1{font-size:clamp(27px,3.3vw,41px);line-height:1.08;letter-spacing:-.03em;margin:3px 0 5px;color:#342d25}
+.masthead h1 em{font-weight:400;color:#76532f}
+.masthead p{font:13px/1.4 var(--sans);margin:0 0 7px;max-width:700px;color:#665d50}
+.eyebrow,.section-label,.world-section-head .section-label{font:600 11px/1.25 var(--sans);letter-spacing:0;text-transform:none;color:#76532f}
+.season-badge{border:0;border-radius:0;padding:2px;color:#665d50;font-size:12px;white-space:nowrap}
+.time-bar{padding:5px 0 2px;border-top:0;border-bottom:1px solid #c8bda6;color:#665d50;gap:6px;font-size:12px}
+.time-bar span:first-child{color:#342d25;font-weight:700}
+.resource-strip{gap:0;margin:1px 0 8px;border-bottom:1px solid #b9ad96}
+.resource{background:transparent;border:0;border-right:1px solid #c8bda6;border-radius:0;min-height:auto;padding:7px 11px}
+.resource:last-child{border-right:0}
+.resource-top{font:600 11px/1.1 var(--sans);color:#665d50;letter-spacing:0}
+.resource-symbol{color:#76532f;font-size:15px}
+.resource-value{font:700 24px/1.1 var(--serif);color:#342d25;letter-spacing:-.03em}
+.resource-rate{color:#3f694e;font:600 10px/1.15 var(--sans)}
+.resource-rate.negative{color:#9c432e}
+.tabs{gap:0;margin:0 0 13px;justify-content:flex-start;border-bottom:1px solid #b9ad96}
+.tab{padding:9px 20px;min-height:44px;color:#665d50;font:700 14px/1.2 var(--sans);border:0;border-bottom:3px solid transparent;background:none}
+.tab.active{border-bottom-color:#76532f;color:#342d25;background:none}
+.two-column{gap:22px}
+.panel,.person-card{background:transparent;border:0;box-shadow:none;border-radius:0;padding:15px 0;border-bottom:1px solid #b9ad96}
+.panel h3,.page-heading h2,.person-card h3,.event-card h2,.world-section-head h2{font-family:var(--serif);color:#342d25;letter-spacing:-.025em}
+.world-section{gap:8px}
+.world-section-head{padding:0;gap:6px}
+.world-section-head h2{font-size:27px;margin:2px 0}
+.world-signal{color:#3f694e;letter-spacing:0;font-weight:600}
+.live-dot{background:#3f694e;box-shadow:none}
+.village-view{border:2px solid #554333;border-radius:3px;box-shadow:0 4px 0 #55433328;background:#3d6254}
+.village-view .village-overlay{font-family:var(--sans);letter-spacing:0;background:linear-gradient(#33291ad9,transparent);padding:12px 14px;color:#fffaf0}
+.village-tag{color:#fffaf0}
+.village-view .village-legend{background:linear-gradient(transparent,#30251bdf);padding:29px 13px 11px;color:#fffaf0;font-family:var(--sans)}
+.map-controls button{background:#f7f1e5;color:#342d25;border:0;border-radius:4px;box-shadow:0 2px 4px #30251b55;min-height:44px;min-width:44px}
+.map-controls button:hover{background:#e5dcc8}
+.map-instruction{color:#fffaf0;background:#342d25cc;border:0;border-radius:0;letter-spacing:0}
+.map-selection,.map-selection.selected{background:transparent;border:0;border-bottom:1px solid #c8bda6;border-radius:0;padding:8px 0;box-shadow:none}
+.selection-symbol{background:#e5dcc8;border:0;border-radius:3px;color:#76532f}
+.selection-text strong{color:#342d25}
+.selection-text span{color:#665d50}
+.selection-action{background:#554333;color:#fffaf0;border:0;border-radius:3px;min-height:44px}
+.event-card{background:#f7f1e5;border:0;border-top:3px solid #554333;border-bottom:1px solid #b9ad96;border-radius:0;box-shadow:none;padding:17px 17px 12px}
+.event-card::before{content:none}
+.event-pill{background:#e5dcc8;color:#76532f;border:0;border-radius:0;letter-spacing:0;text-transform:none;font-weight:700}
+.event-card h2{font-size:32px}
+.speaker{color:#76532f;font-size:12px}
+.event-card p{color:#534a3d;font:16px/1.5 var(--serif)}
+.choices{gap:0}
+.choice{border:0;border-bottom:1px solid #c8bda6;background:transparent;border-radius:0;color:#342d25;box-shadow:none;padding:12px 0;min-height:50px}
+.choice:not(:disabled):hover{background:#e5dcc8;border-color:#c8bda6}
+.choice-index{border:0;border-radius:0;background:#e5dcc8;color:#554333;font:700 16px var(--serif)}
+.choice-arrow{color:#76532f}
+.choice-body strong{font:700 14px/1.25 var(--sans)}
+.choice-body small{color:#665d50;font:12px/1.35 var(--sans)}
+.event-message,.outcome{background:#e6ddd0;color:#342d25;border:0;border-left:3px solid #76532f;border-radius:0}
+.outcome strong{color:#76532f;letter-spacing:0}
+.outcome p{color:#534a3d}
+.day-controls strong{color:#342d25}.day-controls small{color:#665d50}
+.action-button,.secondary-button,.danger-button{border:0;border-radius:3px;background:#554333;color:#fffaf0;min-height:44px;font:700 13px/1.2 var(--sans);box-shadow:none}
+.action-button:hover:not(:disabled){background:#76532f}
+.secondary-button{background:transparent;color:#554333;border:1px solid #a89a81}
+.secondary-button:hover:not(:disabled){background:#e5dcc8}
+.danger-button{background:#8d4b31;color:#fffaf0}
+.mood-head b{color:#342d25}
+.bar-track,.progress-track{background:#d4c9b3;border-radius:0}
+.bar-fill,.progress-fill{background:#867251;border-radius:0}
+.mood-bar.low .bar-fill{background:#9c432e}
+.right-caption,.whisper-mark{color:#76532f}
+.whisper{border-color:#c8bda6;color:#534a3d}
+.orders{background:#e5dcc8;color:#342d25;border:0;border-radius:0}
+.option-list{gap:0}
+.option-row{background:none;color:#342d25;border:0;border-bottom:1px solid #c8bda6;border-radius:0;padding:10px 7px;min-height:44px}
+.option-row.selected{background:#e4dac6;color:#342d25;border-left:3px solid #76532f}
+.option-row small,.build-card small{color:#665d50}
+.option-row .tick{color:#76532f}
+.build-grid{gap:0 12px}
+.build-card{background:none;border:0;border-bottom:1px solid #c8bda6;border-radius:0;padding:12px 0;display:flex;flex-direction:column}
+.build-card .count{border:0;background:#e5dcc8;border-radius:0;color:#554333}
+.build-cost{color:#76532f}
+.build-card button{border:0;border-radius:3px;background:#554333;color:#fffaf0;min-height:44px;margin-top:auto}
+.build-card button:hover:not(:disabled){background:#76532f}
+.people-grid{gap:0 18px}
+.person-avatar{background:#ded2bd;border:0;color:#554333;border-radius:50%;font:700 27px var(--serif)}
+.person-card .role{color:#76532f;letter-spacing:0}
+.person-status{color:#665d50}
+.person-status b{color:#342d25}
+.journal-entry{border-color:#c8bda6}
+.journal-time{color:#76532f}
+.journal-entry h4{color:#342d25;font-family:var(--serif);font-size:17px}
+.achievement{color:#665d50;border-color:#c8bda6}
+.achievement.done{color:#342d25}
+.achievement span:first-child{color:#76532f}
+.chart-note{color:#665d50}
+footer{border-color:#b9ad96;color:#665d50;letter-spacing:0;font-family:var(--sans)}
+.settings-dialog{border:0;border-radius:4px;background:#f7f1e5;color:#342d25;box-shadow:0 8px 30px #342d2555}
+.settings-dialog::backdrop{background:#342d2570}
+.settings-dialog p,.settings-dialog small{color:#534a3d}
+.toast{background:#554333;color:#fffaf0;border:0;border-radius:3px;box-shadow:0 4px 12px #342d2529}
+.empty-list{color:#665d50}
+.day-recap{background:#e5dcc8;border:0;border-left:3px solid #76532f;border-radius:0}
+.recap-head,.recap-close{color:#342d25}
+.recap-stat{background:transparent;color:#3f694e;border:0;border-radius:0}
+.recap-stat.loss{color:#9c432e}
+@media(max-width:640px){
+ .app-shell{padding:0 11px}.topbar{height:53px}.brand-mark{width:35px;height:35px}.brand-mark svg{width:32px;height:32px}.brand-name{font-size:21px}.brand-caption{font-size:9px}.save-status{font-size:9px}
+ .masthead{padding:8px 0 4px}.masthead h1{font-size:25px;margin:2px 0 2px}.masthead p{font-size:11px;line-height:1.28;margin:0 0 3px}.masthead-top .eyebrow{font-size:10px}
+ .season-badge{font-size:10px}.time-bar{font-size:10px;padding:3px 0 3px;gap:4px}
+ .resource-strip{margin:0 0 4px;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.resource{min-height:0;padding:5px 6px;border-bottom:1px solid #c8bda6}.resource:nth-child(3n){border-right:0}.resource:nth-child(n+4){border-bottom:0}
+ .resource-top{font-size:10px}.resource-value{font-size:22px}.resource-rate{font-size:9px}.resource-symbol{font-size:13px}
+ .tabs{justify-content:space-between;margin-bottom:6px;gap:0}.tab{padding:8px 4px;font-size:12px;flex:1;min-height:44px}
+ .world-section-head h2{font-size:22px}.world-section-head .section-label{font-size:10px}
+ .village-view{height:clamp(280px,52svh,390px);border-radius:3px}.map-controls button{width:44px;height:44px}
+ .village-view .village-overlay{font-size:9px;padding:9px 10px}.village-view .village-legend{font-size:10px;padding:26px 10px 8px}
+ .map-selection{min-height:55px;padding:5px 0}.selection-action{max-width:105px;min-height:44px;padding:6px}
+ .panel,.side-column .panel{padding:12px 0}.event-card{padding:12px 10px}.event-card h2{font-size:27px}.event-card p{font-size:15px}.choice-body strong{font-size:13px}.choice-body small{font-size:11px}
+ .page-heading h2{font-size:28px}.build-grid{gap:0 9px}.build-card{padding:10px 0}
+ .people-grid{gap:0}.person-card{padding:12px 0}.journal-entry{grid-template-columns:65px minmax(0,1fr)}.settings-dialog{padding:14px}
+}
+@media(max-width:360px){.masthead h1{font-size:23px}.masthead p{display:none}.time-bar{font-size:9px}.resource-value{font-size:20px}.resource-rate{font-size:9px}.world-section-head h2{font-size:20px}.tab{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.nav-glyph{width:17px;height:17px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#settingsBtn .nav-glyph{width:23px;height:23px;vertical-align:middle}
+@media(min-width:951px){.village-view{height:clamp(350px,37vw,480px)}}
+@media(orientation:landscape) and (max-height:500px){
+ .topbar{height:42px}.brand-mark,.brand-mark svg{width:32px;height:32px}.brand-name{font-size:21px}.brand-caption{font-size:10px}
+ .masthead{padding:4px 0 2px}.masthead h1,.masthead p,.masthead .eyebrow{display:none}.masthead-top{justify-content:flex-end}
+ .time-bar{font-size:11px;padding:2px 0}
+ .resource-strip{grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:0 0 2px}.resource{min-height:0;padding:4px 7px;border-bottom:0}.resource:nth-child(3n){border-right:1px solid #c8bda6}.resource:last-child{border-right:0}.resource-value{font-size:20px}.resource-top,.resource-rate{font-size:9px}
+ .tabs{margin-bottom:4px}.tab{padding:5px 14px;min-height:44px;font-size:12px}
+ .world-section-head h2{font-size:20px}.world-section-head .section-label{font-size:10px}.village-view{height:260px}.map-controls{top:35px}
+}
 </style>
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <div class="brand"><div class="brand-mark" aria-hidden="true">✧</div><div><div class="brand-name">BRAMWOOD</div><div class="brand-caption">THE LIVING WORLD · V0.5.1</div></div></div>
-      <div class="top-controls"><span id="save-status" class="save-status">● Guardado local</span><button class="icon-button" id="settingsBtn" aria-label="Abrir partida y opciones" title="Partida y opciones">⚙</button></div>
+      <div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4 11 22h8L8 35h32L29 22h8L24 4ZM22 35v8m4-8v8M9 44h30"/><path d="M17 28 24 17l7 11"/></svg></div><div><div class="brand-name">Bramwood</div><div class="brand-caption">Crónicas de una aldea · 0.5.2</div></div></div>
+      <div class="top-controls"><span id="save-status" class="save-status">● Guardado local</span><button class="icon-button" id="settingsBtn" aria-label="Abrir partida y opciones" title="Partida y opciones"><svg class="nav-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/><circle cx="8" cy="5" r="2" fill="var(--bg)"/><circle cx="16" cy="12" r="2" fill="var(--bg)"/><circle cx="10" cy="19" r="2" fill="var(--bg)"/></svg></button></div>
     </header>
     <section class="masthead">
-      <div class="masthead-top"><span class="eyebrow">UNA HISTORIA QUE CAMBIA CONTIGO</span><span id="seasonBadge" class="season-badge">✦ Primavera</span></div>
+      <div class="masthead-top"><span class="eyebrow">El destino de tu aldea</span><span id="seasonBadge" class="season-badge">✦ Primavera</span></div>
       <h1>Tu aldea. <em>Tu legado.</em></h1>
-      <p>Cada invierno pesa. Cada vecino recuerda. No hay una única forma de salvar Bramwood.</p>
+      <p>Cada invierno pesa. Cada vecino recuerda.</p>
       <div class="time-bar"><span id="timeText">Año I · Día 1</span><span id="chapterText">Capítulo I · Echar raíces</span></div>
     </section>
     <div class="resource-strip" id="resourceStrip" aria-label="Recursos de la aldea"></div>
     <nav class="tabs" id="tabs" aria-label="Vistas del juego">
-      <button class="tab active" data-tab="aldea" aria-current="page">⌂ <span>Aldea</span></button>
-      <button class="tab" data-tab="consejo">⚒ <span>Consejo</span></button>
-      <button class="tab" data-tab="vecinos">♟ <span>Vecinos</span></button>
-      <button class="tab" data-tab="cronica">☷ <span>Crónica</span></button>
+      <button class="tab active" data-tab="aldea" aria-current="page"><svg class="nav-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-7h4v7"/></svg> <span>Aldea</span></button>
+      <button class="tab" data-tab="consejo"><svg class="nav-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 21 12-12m-7 1-4-4L9 2l5 5-2 2M15 11l6 6-3 3-6-6"/></svg> <span>Consejo</span></button>
+      <button class="tab" data-tab="vecinos"><svg class="nav-glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3Z"/></svg> <span>Vecinos</span></button>
+      <button class="tab" data-tab="cronica"><svg class="nav-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h13l3 3v14H4zM16 4v5h4M8 12h8M8 16h8"/></svg> <span>Crónica</span></button>
     </nav>
     <main>
       <div id="aldea" class="tab-content active">
         <div class="two-column">
           <div class="primary-column">
             <section class="world-section" aria-label="Mapa interactivo de Bramwood">
-              <div class="world-section-head"><div><div class="section-label">EL MUNDO ESTÁ VIVO · V0.5</div><h2>Desde el corazón del bosque</h2></div><span class="world-signal"><span class="live-dot"></span> MUNDO EN MOVIMIENTO</span></div>
+              <div class="world-section-head"><div><div class="section-label">Mapa interactivo</div><h2>Bramwood hoy</h2></div><span class="world-signal"><span class="live-dot"></span> Habitantes en movimiento</span></div>
               <div class="village-view" id="villageView">
                 <canvas id="worldCanvas" class="world-canvas" role="img" aria-label="Mapa isométrico interactivo de Bramwood, con edificios, caminos, árboles y habitantes. Pulsa un edificio o una persona para inspeccionarlo.">Tu navegador no admite mapas Canvas.</canvas>
-                <div class="village-overlay"><span class="village-tag">✦ TERRITORIO DE BRAMWOOD</span><span id="viewWeather">☀ Despejado</span></div>
+                <div class="village-overlay"><span class="village-tag">Territorio de Bramwood</span><span id="viewWeather">☀ Despejado</span></div>
                 <div class="map-controls" aria-label="Controles del mapa"><button type="button" id="zoomIn" title="Acercar mapa" aria-label="Acercar mapa">+</button><button type="button" id="zoomOut" title="Alejar mapa" aria-label="Alejar mapa">−</button><button type="button" id="zoomHome" title="Centrar mapa" aria-label="Centrar mapa">⌖</button></div>
                 <div class="village-legend"><span id="populationView">♟ 18 habitantes</span><span id="defenseView">⚔ Defensa 20</span></div>
                 <div class="map-instruction">Arrastra para explorar · Toca para inspeccionar · Pellizca para ampliar</div>
@@ -57,22 +201,22 @@
               <div class="day-recap" id="daySummary" hidden aria-live="polite"></div>
             </section>
             <section id="eventContainer" class="event-area" aria-live="polite"></section>
-            <section class="day-controls panel"><div><div class="section-label">EL TIEMPO NO SE DETIENE</div><strong id="turnHelp">Resuelve primero la decisión pendiente.</strong><small id="dailyEstimate">Proyección diaria</small></div><div class="turn-buttons"><button id="nextDay" class="action-button">Siguiente día <span>→</span></button><button id="skipDays" class="secondary-button" title="Avanzar hasta 7 días; se detiene ante cualquier evento">Hasta 7 días »</button></div></section>
+            <section class="day-controls panel"><div><div class="section-label">El siguiente día</div><strong id="turnHelp">Resuelve primero la decisión pendiente.</strong><small id="dailyEstimate">Proyección diaria</small></div><div class="turn-buttons"><button id="nextDay" class="action-button">Siguiente día <span>→</span></button><button id="skipDays" class="secondary-button" title="Avanzar hasta 7 días; se detiene ante cualquier evento">Hasta 7 días »</button></div></section>
           </div>
           <aside class="side-column">
-            <section class="panel mood-panel"><div class="section-label">EL PULSO DE LA ALDEA</div><div id="moodBars"></div></section>
-            <section class="panel objective-panel"><div class="section-label">EL PRÓXIMO HITO</div><h3 id="objectiveTitle">Echar raíces</h3><p id="objectiveText">Sobrevive y asegura comida para la aldea.</p><div class="progress-track"><div id="objectiveBar" class="progress-fill"></div></div><div id="objectivePercent" class="right-caption">0%</div></section>
-            <section class="panel whispers-panel"><div class="section-label">SUSURROS Y AMENAZAS</div><div id="whispers"></div></section>
+            <section class="panel mood-panel"><div class="section-label">El pulso de la aldea</div><div id="moodBars"></div></section>
+            <section class="panel objective-panel"><div class="section-label">Próximo hito</div><h3 id="objectiveTitle">Echar raíces</h3><p id="objectiveText">Sobrevive y asegura comida para la aldea.</p><div class="progress-track"><div id="objectiveBar" class="progress-fill"></div></div><div id="objectivePercent" class="right-caption">0%</div></section>
+            <section class="panel whispers-panel"><div class="section-label">Susurros y amenazas</div><div id="whispers"></div></section>
           </aside>
         </div>
       </div>
-      <div id="consejo" class="tab-content"><div class="page-heading"><div><div class="section-label">EL PRECIO DE GOBERNAR</div><h2>El consejo de Bramwood</h2><p>Dos órdenes por día. Construir, reorganizar el trabajo o cambiar las raciones consume una orden.</p></div><span class="orders" id="ordersCount">2 órdenes</span></div><div class="council-columns"><section class="panel"><div class="section-label">DÓNDE TRABAJA LA ALDEA</div><h3>Prioridad de trabajo</h3><div id="focusGrid" class="option-list"></div><div class="section-label spaced">EL PAN DE CADA DÍA</div><h3>Política alimentaria</h3><div id="edictGrid" class="option-list"></div></section><section class="panel"><div class="section-label">UN POBLADO SE LEVANTA PIEDRA A PIEDRA</div><h3>Construcciones</h3><div id="buildGrid" class="build-grid"></div></section></div></div>
-      <div id="vecinos" class="tab-content"><div class="page-heading"><div><div class="section-label">NO SON SOLO NÚMEROS</div><h2>Las personas de Bramwood</h2><p>Las decisiones afectan su confianza. Algunos estarán contigo en los momentos difíciles. Otros recordarán lo que hiciste.</p></div></div><div id="peopleGrid" class="people-grid"></div><section class="panel people-summary" id="peopleSummary"></section></div>
-      <div id="cronica" class="tab-content"><div class="page-heading"><div><div class="section-label">NADA SE BORRA DEL TODO</div><h2>Crónica de Bramwood</h2><p>Registros del consejo, acontecimientos, pérdidas y victorias. Cada partida escribe una historia distinta.</p></div><button class="secondary-button" id="exportChronicle">Exportar crónica ↧</button></div><div class="two-column"><section class="panel"><div class="section-label">EL LIBRO DE LOS DÍAS</div><div id="journalList" class="journal"></div></section><aside class="side-column"><section class="panel"><div class="section-label">LEGADO</div><h3 id="legacyTitle">Una historia por escribir</h3><div id="achievementList"></div></section><section class="panel"><div class="section-label">EVOLUCIÓN DE LAS RESERVAS</div><div id="chartArea"></div></section></aside></div></div>
+      <div id="consejo" class="tab-content"><div class="page-heading"><div><div class="section-label">Decisiones del consejo</div><h2>El consejo de Bramwood</h2><p>Dos órdenes por día. Construir, reorganizar el trabajo o cambiar las raciones consume una orden.</p></div><span class="orders" id="ordersCount">2 órdenes</span></div><div class="council-columns"><section class="panel"><div class="section-label">Trabajo de la aldea</div><h3>Prioridad de trabajo</h3><div id="focusGrid" class="option-list"></div><div class="section-label spaced">Raciones</div><h3>Política alimentaria</h3><div id="edictGrid" class="option-list"></div></section><section class="panel"><div class="section-label">Obras</div><h3>Construcciones</h3><div id="buildGrid" class="build-grid"></div></section></div></div>
+      <div id="vecinos" class="tab-content"><div class="page-heading"><div><div class="section-label">Vecindario</div><h2>Las personas de Bramwood</h2><p>Las decisiones afectan su confianza. Algunos estarán contigo en los momentos difíciles. Otros recordarán lo que hiciste.</p></div></div><div id="peopleGrid" class="people-grid"></div><section class="panel people-summary" id="peopleSummary"></section></div>
+      <div id="cronica" class="tab-content"><div class="page-heading"><div><div class="section-label">Memoria de la aldea</div><h2>Crónica de Bramwood</h2><p>Registros del consejo, acontecimientos, pérdidas y victorias. Cada partida escribe una historia distinta.</p></div><button class="secondary-button" id="exportChronicle">Exportar crónica ↧</button></div><div class="two-column"><section class="panel"><div class="section-label">Libro de los días</div><div id="journalList" class="journal"></div></section><aside class="side-column"><section class="panel"><div class="section-label">Legado</div><h3 id="legacyTitle">Una historia por escribir</h3><div id="achievementList"></div></section><section class="panel"><div class="section-label">Evolución de las reservas</div><div id="chartArea"></div></section></aside></div></div>
     </main>
-    <footer><span>BRAMWOOD · THE LIVING WORLD · V0.5.1.1</span><span>Sin anuncios · Sin cuentas · Sin servidores</span></footer>
+    <footer><span>Bramwood · v0.5.2</span><span>Sin anuncios · Sin cuentas · Sin servidores</span></footer>
   </div>
-  <dialog id="settingsDialog" class="settings-dialog"><div class="dialog-header"><div><div class="section-label">TU PARTIDA</div><h2>Archivo del consejo</h2></div><button id="closeSettings" class="icon-button" aria-label="Cerrar">×</button></div><p>El progreso se guarda en este dispositivo. Exporta la partida si quieres conservarla al cambiar de navegador o teléfono.</p><div class="dialog-actions"><button id="exportSave" class="action-button">Exportar partida ↓</button><button id="importSave" class="secondary-button">Importar partida ↑</button><input id="importInput" type="file" accept=".json,application/json" hidden /><button id="newGame" class="danger-button">Empezar otra historia</button></div><small>La partida nueva sustituye la guardada. Las partidas antiguas de otras versiones no se mezclan automáticamente.</small></dialog>
+  <dialog id="settingsDialog" class="settings-dialog"><div class="dialog-header"><div><div class="section-label">Tu partida</div><h2>Archivo del consejo</h2></div><button id="closeSettings" class="icon-button" aria-label="Cerrar">×</button></div><p>El progreso se guarda en este dispositivo. Exporta la partida si quieres conservarla al cambiar de navegador o teléfono.</p><div class="dialog-actions"><button id="exportSave" class="action-button">Exportar partida ↓</button><button id="importSave" class="secondary-button">Importar partida ↑</button><input id="importInput" type="file" accept=".json,application/json" hidden /><button id="newGame" class="danger-button">Empezar otra historia</button></div><small>La partida nueva sustituye la guardada. Las partidas antiguas de otras versiones no se mezclan automáticamente.</small></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script>// Bramwood — Memoria y Consecuencias. Motor puro, sin dependencias ni llamadas de red.
 const VERSION = 3;

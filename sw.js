@@ -1,5 +1,5 @@
-// Bramwood v0.5.1: the whole application lives in index.html.
-const CACHE='bramwood-living-v051';
+// Bramwood v0.5.2: the whole application lives in index.html.
+const CACHE='bramwood-living-v052';
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.add('./index.html')).then(() => self.skipWaiting()));
 });

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {newGame,eventInfo,decide,advance,construct,setFocus,setEdict,seasonOf,yearOf,capacity,dailyEstimate,validateSave,BUILDINGS,EVENT_COUNT} from '../engine.js';
+import {newGame,eventInfo,decide,advance,construct,setFocus,setEdict,seasonOf,yearOf,capacity,dailyEstimate,validateSave,BUILDINGS,EVENT_COUNT} from './engine.js';
 
 function clearEvent(s){if(!s.currentEvent)return;const e=eventInfo(s);const safe=e.choices.find(c=>c.affordable);assert.ok(safe,`Sin decisión posible en ${e.id} día ${s.day}`);assert.equal(decide(s,safe.id).ok,true);}
 test('Inicio: aldea vulnerable, evento y cinco recursos',()=>{const s=newGame(123);assert.equal(s.population,18);assert.equal(s.stats.security,20);assert.equal(s.resources.wood,105);assert.equal(eventInfo(s).id,'wolves');assert.equal(Object.keys(s.resources).length,5);assert.ok(EVENT_COUNT>=20);});

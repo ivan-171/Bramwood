@@ -1,4 +1,4 @@
-# Bramwood v0.5.1 — The Living World (FIX GitHub Pages)
+# Bramwood v0.5.2 — Almanaque de la aldea
 
 ## Despliegue a GitHub Pages
 
@@ -17,3 +17,6 @@ Mantiene la clave local del motor disponible: `bramwood-save-v3`, para respetar 
 ## Offline
 
 Con `sw.js`, el juego puede seguir abriéndose sin conexión después de la primera carga; el trabajador intenta primero la red cuando estás conectado para evitar páginas obsoletas. El juego también funciona si subes únicamente `index.html`, aunque en ese caso no contará con caché offline propia.
+
+## v0.5.2
+Rediseño como almanaque de aldeanos: papel de lino, tinta y madera, recursos en un registro compacto, mapa prioritario, iconos lineales propios y decisiones y crónica sin cajas repetidas. Motor y guardado v3 intactos. [QA v0.5.2](QA-v052.md).
